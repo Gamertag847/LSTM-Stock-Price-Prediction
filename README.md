@@ -36,10 +36,10 @@ A baseline that predicts the previous day's closing price is also used for compa
 
 | Model | MAE (USD) | RMSE (USD) |
 | --- | --- | --- |
-| LSTM | Pending execution | Pending execution |
-| Previous price baseline | Pending execution | Pending execution |
+| LSTM | 5.5639 | 6.8183 |
+| Previous price baseline | 2.0002 | 2.7015 |
 
-The notebook has not been executed, so numerical results are not available yet. Run all cells in Google Colab and replace the pending values with the printed results. If LSTM has lower test errors than the baseline, it performs better on the corresponding metrics. A decrease in training loss alone does not prove good test performance.
+Based on the Google Colab test results, the LSTM model has an average absolute prediction error of about $5.56. The previous price baseline performs better because it has lower MAE and RMSE values. The prediction graph shows that LSTM follows the general stock price trend, but its predictions are smoother and often lag behind sudden price changes. This is especially noticeable during the price increase near the end of 2024. The model could be improved by testing different sequence lengths and model settings using a separate validation set. The results are from one Colab run and are rounded to four decimal places.
 
 This is a one-step-ahead prediction using observed historical prices, not a multi-day forecast. Stock prices are affected by external factors such as news and economic conditions, which are not included in this model.
 
